@@ -1,0 +1,238 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            transition: background-color 0.5s ease;
+        }
+        
+        .box {
+            width: 100%;
+            max-width: 700px;
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+        
+        body.dark-mode .box {
+            background-color: #1a1a2e;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 30px;
+            background: rgb(69, 38, 179);
+            color: white;
+        }
+        
+        body.dark-mode .header {
+            background: linear-gradient(to right, #16213e, #0f3460);
+        }
+        
+        .header h2 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .icon {
+            cursor: pointer;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .icon:hover {
+            background-color: rgba(255, 255, 255, 0.3);
+            transform: rotate(30deg);
+        }
+        
+        .icon i {
+            font-size: 22px;
+        }
+        
+        .counter {
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .counter-value-display {
+            margin-bottom: 50px;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            width: 700px;
+        }
+        
+        body.dark-mode .counter-value-display {
+            background: linear-gradient(to right, #16213e, #0f3460);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .counter-value-display h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        body.dark-mode .counter-value-display h3 {
+            color: #ccc;
+        }
+        
+        .counter-value {
+            font-size: 80px;
+            font-weight: 800;
+            color: #4a00e0;
+            transition: all 0.3s ease;
+        }
+        
+        body.dark-mode .counter-value {
+            color: #8e2de2;
+        }
+        
+        .counter-buttons {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .container {
+            flex: 1;
+            min-width: 180px;
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+        
+        .container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .container:nth-child(1) {
+            background: linear-gradient(to bottom right, #36D1DC, #5B86E5);
+            color: white;
+        }
+        
+        .container:nth-child(2) {
+            background: linear-gradient(to bottom right, #FF5E62, #FF9966);
+            color: white;
+        }
+        
+        .container:nth-child(3) {
+            background: linear-gradient(to bottom right, #11998e, #38ef7d);
+            color: white;
+        }
+        
+        body.dark-mode .container {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .container h2 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .container .value {
+            font-size: 42px;
+            font-weight: 700;
+        }
+        
+        .counter-history {
+            margin-top: 40px;
+            padding: 25px;
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+
+        
+        .instructions {
+            margin-top: 25px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            padding: 10px;
+        }
+        
+        body.dark-mode .instructions {
+            color: #aaa;
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .counter-buttons {
+                flex-direction: column;
+            }
+            
+            .container {
+                width: 100%;
+                height: 150px;
+            }
+            
+            .header h2 {
+                font-size: 24px;
+            }
+            
+            .counter-value {
+                font-size: 70px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            
+            .header h2 {
+                font-size: 22px;
+            }
+            
+            .counter {
+                padding: 30px 20px;
+            }
+            
+            .container h2 {
+                font-size: 20px;
+            }
+            
+            .container .value {
+                font-size: 36px;
+            }
+            
+            .counter-value {
+                font-size: 60px;
+            }
+        }
